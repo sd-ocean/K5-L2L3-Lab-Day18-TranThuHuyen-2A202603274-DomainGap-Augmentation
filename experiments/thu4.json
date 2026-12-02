@@ -1,0 +1,14 @@
+{
+  "note": "Giu tap anh cua thu2 va thu mosaic de do tac dong cua augmentation ghep anh.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

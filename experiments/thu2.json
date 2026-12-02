@@ -1,0 +1,12 @@
+{
+  "note": "Giam tu 200 xuong 100 anh mo phong de do anh huong cua luong synthetic.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
